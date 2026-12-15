@@ -2409,3 +2409,26 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
   .more-list { grid-template-columns: repeat(2, 1fr); }
   .more-item { padding: 18px 20px; }
 }
+
+/* ---------- Visual & Graphic Design (sub section) ---------- */
+
+.visual-design {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--jet);
+}
+
+.visual-design .more-intro { margin-bottom: 22px; }
+
+.visual-list { grid-template-columns: repeat(2, 1fr); gap: 22px 16px; }
+
+.visual-list .project-img {
+  aspect-ratio: 4 / 5;
+  background: var(--onyx);
+}
+
+.visual-list .project-year { letter-spacing: 0.14em; }
+
+@media (min-width: 1024px) {
+  .visual-list { grid-template-columns: repeat(3, 1fr); gap: 28px 22px; }
+}
