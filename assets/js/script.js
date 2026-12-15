@@ -377,7 +377,7 @@ if (form) {
     const subject = `[포트폴리오 문의] ${name || '이름 없음'}`;
     const content = `${body}\n\n---\n보낸 사람: ${name}\n회신 이메일: ${email}`;
 
-    window.location.href = 'mailto:heejeekee07@gmail.com'
+    window.location.href = 'mailto:heejeekee@naver.com'
       + '?subject=' + encodeURIComponent(subject)
       + '&body=' + encodeURIComponent(content);
   });
