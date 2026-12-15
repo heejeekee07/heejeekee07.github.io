@@ -332,6 +332,27 @@ const PROJECTS = {
     links: [
       { label: 'Instagram — 치카푸카 게시물', href: 'https://www.instagram.com/ssurgge/p/Cvrdc2Mxz93/' }
     ]
+  },
+
+  'vm-plends': {
+    kicker: '2023 · Brand · App',
+    title: 'Plends — 반려식물 돌봄 서비스',
+    desc: '개발자 1명 · 기획자 2명과 함께 반려식물을 안심하고 맡기는 서비스를 기획해 앱으로 만들었고, 저는 디자인을 맡았습니다. 테라리움을 선으로만 그린 마크와 넉넉한 라운드 워드마크로 브랜드를 잡고, 식물 사진을 배경으로 쓰는 화면 규칙을 정리했습니다. 2023 콘텐츠 유니버스 코리아(KINTEX)에서 대상을 받고 중소벤처기업부 장관상을 수상했으며 이데일리 인터뷰가 실렸습니다.',
+    outcomes: ['2023 콘텐츠 유니버스 코리아 대상', '중소벤처기업부 장관상', '이데일리 인터뷰', '4인 팀 · 디자인 담당'],
+    meta: [
+      ['역할', '브랜드 디자인 · 앱 화면 (팀 프로젝트)'],
+      ['도구', 'Illustrator · 앱 프로토타이핑'],
+      ['기간', '2023'],
+      ['결과물', '브랜드 마크, 앱 화면, 발표 자료']
+    ],
+    images: [
+      ['vm-plends-mark.jpg', '테라리움 라인 드로잉과 Plends 워드마크로 만든 브랜드 마크'],
+      ['vm-plends-wordmark.jpg', '식물 사진 위에 올린 Plends 워드마크']
+    ],
+    links: [
+      { label: 'Instagram — Plends 게시물', href: 'https://www.instagram.com/ssurgge/p/C5S_C9IRFaO/' },
+      { label: '이데일리 기사', href: 'https://www.edaily.co.kr/news/read?newsId=01899126635805064&mediaCodeNo=257' }
+    ]
   }
 
 };
