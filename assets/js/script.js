@@ -79,15 +79,15 @@ const IMG = './assets/images/';
 const PROJECTS = {
 
   pen: {
-    kicker: '2023 · Product · Living & Goods',
-    title: 'La Monto 딥펜',
-    desc: '캘리그라피를 위한 잉크 딥펜입니다. 흩어져 있던 펜·잉크·팁을 하나의 축으로 묶고, 뚜껑 안에 닙 2개를 보관하고 교체할 수 있게 구조를 잡았습니다. 패키지와 인쇄물, 전시 그래픽까지 같은 언어로 마감한 개인 브랜드 La Monto의 첫 제품입니다.',
-    outcomes: ['D2B 디자인페어 입선', '디자인코리아 2023 부스 전시', '개인 작업 100% — 제품·패키지·인쇄·전시'],
+    kicker: '2021.11 — 2023 · Product · Branding',
+    title: 'La Monto 딥펜 (DEEP PEN)',
+    desc: '캘리그라피와 잉크 드로잉을 위한 딥펜입니다. 펜촉을 뽑을 때 잉크가 손에 묻고 부속품을 따로 챙겨야 했던 사용 방식을 문제로 잡고, 호리병 형상을 모티브로 펜대 안에 닙 2개 이상을 보관하며 빠르게 교체할 수 있는 일체형 구조를 만들었습니다. 2021~2022년 제품 디자인을 거쳐 2023년 개인 브랜드 La Monto로 패키지·인쇄물·전시 그래픽까지 같은 언어로 마감하고 디자인코리아 2023에 부스를 냈습니다.',
+    outcomes: ['디자인코리아 2023 부스 전시', 'D2B 디자인페어 입선', '닙 2개 내장 · 교체 구조', '제품·패키지·인쇄·전시까지 직접 마감'],
     meta: [
-      ['역할', '제품 디자인 · 패키지 · 인쇄물 · 전시 그래픽'],
+      ['역할', '제품 디자인 · 3D 모델링 · 패키지 · 인쇄물 · 전시 그래픽'],
       ['도구', 'Rhino 3D · KeyShot · Illustrator · InDesign'],
-      ['기간', '2023'],
-      ['결과물', '제품, 패키지, 명함·포스터·리플릿, 부스 그래픽']
+      ['기간', '2021.11 — 2022.03 제품 디자인 · 2023 디자인코리아 전시'],
+      ['결과물', '제품, 패키지, 명함 · 포스터 · 리플릿, 부스 그래픽']
     ],
     images: [
       ['lamonto-hand.jpg', 'La Monto 딥펜을 손에 쥐고 잉크병 위에서 촬영한 제품 사진'],
@@ -95,7 +95,11 @@ const PROJECTS = {
       ['lamonto-scene.jpg', '딥펜과 잉크병을 놓은 스타일링 사진'],
       ['lamonto-cover.jpg', 'La Monto 딥펜 박스 패키지 사진']
     ],
-    link: { label: 'Instagram @la_monto_studio', href: 'https://instagram.com/la_monto_studio' }
+    links: [
+      { label: 'YouTube — 디자인코리아 2023 부스 전시', href: 'https://youtu.be/tA0w2bQwp4E' },
+      { label: 'YouTube — 제품디자인 졸업전시 준비 과정', href: 'https://youtu.be/1Sim4q-hHkQ' },
+      { label: 'Instagram @la_monto_studio', href: 'https://www.instagram.com/la_monto_studio/' }
+    ]
   },
 
   brand: {
@@ -111,6 +115,10 @@ const PROJECTS = {
     images: [
       ['lamonto-brand.jpg', 'La Monto 명함, 배지, 리플릿, 사인 이미지'],
       ['lamonto-cover.jpg', 'La Monto 딥펜 패키지']
+    ],
+    links: [
+      { label: 'Instagram @la_monto_studio', href: 'https://www.instagram.com/la_monto_studio/' },
+      { label: 'Pinterest — 브랜딩 아카이브', href: 'https://kr.pinterest.com/heejeekee07/_created/' }
     ]
   },
 
@@ -130,8 +138,7 @@ const PROJECTS = {
       ['rocket-angles.jpg', '세 가지 각도로 조절한 스탠드 렌더링'],
       ['rocket-dark.jpg', '노즐과 관절부 클로즈업 렌더링'],
       ['rocket-use.jpg', '책상 위에서 사용하는 모습']
-    ],
-    link: { label: 'YouTube — 시연 영상', href: 'https://youtu.be/egk9tIthPAE' }
+    ]
   },
 
   mario: {
@@ -172,8 +179,8 @@ const PROJECTS = {
   playground: {
     kicker: '2024 — 2026 · Playground · Structure Design',
     title: '놀이시설 신규 구조물 설계',
-    desc: '놀이시설·조경 구조물을 설계·제조하는 회사에서 미국 바이어 7개사와 일하며 신규 구조물을 설계했습니다. 바이어 요구와 안전규정에 맞춰 Rhino로 구조를 모델링하고 GstarCAD로 도면을 작성했으며, 부품 구성을 표준화한 파트리스트 시스템을 세워 설계 변경에 빠르게 대응했습니다.',
-    outcomes: ['미국 바이어 7개사 협업', '신규 구조물 20건', '설계 도면 100건', '파트리스트 시스템 구축'],
+    desc: '놀이시설·조경 구조물을 설계·제조하는 회사에서 GameTime · Playcraft Systems · Play & Park · Superior(미국), Aneby(스웨덴), CREO(네덜란드), Design Park(한국)까지 7개사와 일하며 신규 구조물을 설계했습니다. 바이어 요구와 안전규정에 맞춰 Rhino로 구조를 모델링하고 GstarCAD로 도면을 작성했으며, 부품 구성을 표준화한 파트리스트 시스템을 세워 설계 변경에 빠르게 대응했습니다.',
+    outcomes: ['해외·국내 바이어 7개사 협업', '신규 구조물 20건', '설계 도면 100건', '파트리스트 시스템 구축'],
     meta: [
       ['역할', '신규 구조물 설계 · 3D 모델링 · 도면'],
       ['도구', 'Rhino 3D · GstarCAD · KeyShot'],
@@ -185,6 +192,9 @@ const PROJECTS = {
       ['play-tube.jpg', '튜브 슬라이드가 결합된 놀이 구조물'],
       ['play-monkey.jpg', '원숭이 캐릭터 클라이머가 설치된 놀이터'],
       ['play-crab.jpg', '게 형태 클라이머가 설치된 놀이터']
+    ],
+    links: [
+      { label: 'GameTime (USA)', href: 'https://www.gametime.com/' }
     ]
   },
 
@@ -290,7 +300,7 @@ const modalTitle = document.querySelector('[data-modal-title]');
 const modalDesc = document.querySelector('[data-modal-desc]');
 const modalOutcomes = document.querySelector('[data-modal-outcomes]');
 const modalMeta = document.querySelector('[data-modal-meta]');
-const modalLink = document.querySelector('[data-modal-link]');
+const modalLinks = document.querySelector('[data-modal-links]');
 
 const closeModal = function () {
   if (!modalContainer) return;
@@ -320,13 +330,13 @@ const openProject = function (key) {
     return `<div><dt>${row[0]}</dt><dd>${row[1]}</dd></div>`;
   }).join('');
 
-  if (project.link) {
-    modalLink.textContent = project.link.label;
-    modalLink.href = project.link.href;
-    modalLink.hidden = false;
-  } else {
-    modalLink.hidden = true;
-    modalLink.removeAttribute('href');
+  const links = project.links || (project.link ? [project.link] : []);
+
+  if (modalLinks) {
+    modalLinks.innerHTML = links.map(function (item) {
+      return `<li><a class="project-link" href="${item.href}" target="_blank" rel="noopener">${item.label}</a></li>`;
+    }).join('');
+    modalLinks.hidden = links.length === 0;
   }
 
   modalContainer.classList.add('active');

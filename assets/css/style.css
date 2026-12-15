@@ -2309,3 +2309,103 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 .timeline-list span { font-size: var(--fs-7); }
 
 .content-card::before { border-radius: inherit; }
+
+/* ---------- 프로젝트 링크 목록 (모달) ---------- */
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 16px;
+}
+
+.project-links[hidden] { display: none; }
+
+.project-links li { display: flex; }
+
+.project-links .project-link { margin-top: 0; }
+
+/* ---------- More Projects & Collaborations ---------- */
+
+.more-projects { margin-top: 34px; }
+
+.more-intro {
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  line-height: 1.7;
+  margin: 10px 0 18px;
+}
+
+.more-list {
+  display: grid;
+  gap: 12px;
+}
+
+.more-item {
+  position: relative;
+  background: var(--border-gradient-onyx);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-2);
+  z-index: 1;
+}
+
+.more-item::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: var(--bg-gradient-jet);
+  z-index: -1;
+}
+
+.more-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.more-title { font-size: var(--fs-5); color: var(--white-2); }
+
+.more-year {
+  flex: none;
+  font-size: var(--fs-8);
+  color: var(--light-gray-70);
+  letter-spacing: 0.02em;
+}
+
+.more-text {
+  margin-top: 8px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  line-height: 1.75;
+}
+
+.more-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 12px;
+}
+
+.more-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-8);
+  color: var(--purple-soft);
+  border-bottom: 1px solid hsla(258, 90%, 66%, 0.4);
+  padding-bottom: 2px;
+  transition: var(--transition-1);
+}
+
+.more-links a:hover { color: var(--white-2); border-bottom-color: var(--white-2); }
+
+.more-links ion-icon { font-size: 14px; }
+
+@media (min-width: 640px) {
+  .more-list { grid-template-columns: repeat(2, 1fr); }
+  .more-item { padding: 18px 20px; }
+}
