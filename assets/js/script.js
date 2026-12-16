@@ -212,6 +212,28 @@ const PROJECTS = {
       ['산출물', 'Rhino 모델링, GstarCAD 도면, 파트리스트, 설치 매뉴얼, 체크리스트']
     ],
     images: [
+      ['play-team-site.jpg', '미국 현장 설치 (드론 촬영) — 놀이터 전체를 찍은 항공 사진', '16 / 9'],
+      ['play-insitu.jpg', '물방울 형태 클라이머가 설치된 놀이터'],
+      ['play-tube.jpg', '튜브 슬라이드가 결합된 놀이 구조물'],
+      ['play-monkey.jpg', '원숭이 캐릭터 클라이머가 설치된 놀이터'],
+      ['play-crab.jpg', '게 형태 클라이머가 설치된 놀이터']
+    ],
+    links: [
+      { label: 'GameTime (USA)', href: 'https://www.gametime.com/' }
+    ]
+  },
+
+  climber: {
+    kicker: 'Personal · Play Structure Series',
+    title: 'Play Structure Series — Personal',
+    desc: '개인 작업으로 만든 놀이 구조물 시리즈입니다. 파이프와 패널의 구조를 먼저 정하고 캐릭터 형태를 만든 콘셉트로, 피시·스파이더·에그 스피너·몬키와 튜브 슬라이드까지 직접 모델링하고 렌더링했습니다. 아이들의 등반·이동·체류 동선을 나눠 놀이 행동이 자연스럽게 이어지도록 했고, 머리 끼임(Head Probe) 기준에 맞춰 개구부와 간격을 조정했습니다.',
+    outcomes: ['개인 작업 · 기여도 100%', '설치 4건 · 렌더 8컷', 'Head Probe 안전 기준 반영'],
+    meta: [
+      ['역할', '콘셉트 디자인 · 3D 모델링 · 렌더링'],
+      ['도구', 'Rhino 3D · KeyShot'],
+      ['기간', '2024 — 2026']
+    ],
+    images: [
       ['play-fish-render.jpg', '피시 클라이머 3D 렌더', '1423 / 1105'],
       ['play-fish-render2.jpg', '그린 크리처 클라이머 렌더', '1492 / 1054'],
       ['play-fish-install.jpg', '수족관 놀이공간 설치 (미국) — 아이들이 피시 클라이머를 타고 있는 모습', '1173 / 912'],
@@ -224,36 +246,6 @@ const PROJECTS = {
       ['play-egg-install.jpg', '에그 스피너 2기 — 해변 놀이터 설치', '1264 / 843'],
       ['play-monkey-scene.jpg', '몬키 클라이머 설치 환경 시뮬레이션', '1440 / 720'],
       ['play-crab-install.jpg', '클라이머 + 튜브 슬라이드 — 공원 설치', '922 / 1152']
-    ],
-    links: [
-      { label: 'GameTime (USA)', href: 'https://www.gametime.com/' }
-    ]
-  },
-
-  climber: {
-    kicker: '2024 — 2026 · Playground · Concept',
-    title: 'Character Climber Series',
-    desc: '파이프와 패널의 구조를 먼저 정하고 파도·물방울 형태를 만든 개인 콘셉트입니다. 아이들의 등반·이동·체류 동선을 나눠 놀이 행동이 자연스럽게 이어지도록 했고, 머리 끼임(Head Probe) 기준에 맞춰 개구부와 간격을 조정했습니다.',
-    outcomes: ['개인 콘셉트 5종', 'Head Probe 안전 기준 반영', '형태 · 동선 계획'],
-    meta: [
-      ['역할', '콘셉트 디자인 · 3D 모델링 · 렌더링'],
-      ['도구', 'Rhino 3D · KeyShot'],
-      ['기간', '2024 — 2026']
-    ],
-    images: [
-      ['play-wave.jpg', '파도 형태 웨이브 클라이머 렌더링'],
-      ['play-waterdrop.jpg', '물방울 형태 클라이머 렌더링']
-    ]
-  },
-
-  sketch: {
-    kicker: '2021 — 2023 · Sketch',
-    title: '스케치 · 드로잉',
-    desc: '모델링 전에 손으로 먼저 그립니다. 제품, 운송수단, 가구, 인물과 동물을 마커 렌더링과 연필 소묘로 정리한 작업입니다. 형태를 빠르게 여러 개 비교할 때 지금도 이 방식으로 시작합니다.',
-    outcomes: ['마커 렌더링', '연필 소묘', '제품 · 운송수단 · 가구 · 인물'],
-    meta: [
-      ['도구', '마커 · 색연필 · 연필'],
-      ['기간', '2021 — 2023']
     ],
     images: [
       ['sketch-1.jpg', '마커 렌더링 스케치 모음'],
