@@ -2436,3 +2436,96 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 @media (min-width: 1024px) {
   .visual-list { grid-template-columns: repeat(3, 1fr); gap: 28px 22px; }
 }
+
+/* ---------- La Monto 갤러리 ---------- */
+
+.gallery-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  font-weight: var(--fw-500);
+  letter-spacing: 0.14em;
+}
+
+.gallery-heading:not(:first-of-type) { margin-top: 34px; }
+
+.gallery-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--jet);
+}
+
+.gallery-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 9px;
+  border: 1px solid hsla(45, 100%, 72%, 0.3);
+  background: hsla(45, 100%, 72%, 0.12);
+  color: var(--orange-yellow-crayola);
+  font-size: 10px;
+  letter-spacing: 0;
+}
+
+/* 썸네일이 서로 다른 비율이어도 잘리지 않도록 컬럼(masonry) 배치 */
+.lamonto-gallery {
+  columns: 2;
+  column-gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-item {
+  display: inline-block;
+  width: 100%;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+  margin: 0 0 16px;
+  vertical-align: top;
+}
+
+.gallery-tile {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.gallery-thumb {
+  margin-bottom: 8px;
+  border-radius: 12px;
+}
+
+.gallery-thumb img { object-fit: cover; }
+
+.gallery-caption {
+  display: block;
+  padding-left: 2px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  line-height: 1.4;
+  transition: var(--transition-1);
+}
+
+.gallery-tile:hover .gallery-caption,
+.gallery-tile:focus-visible .gallery-caption { color: var(--white-2); }
+
+.gallery-note { margin-top: -2px; }
+
+@media (min-width: 580px) {
+  .lamonto-gallery { column-gap: 18px; }
+  .gallery-item { margin-bottom: 20px; }
+}
+
+@media (min-width: 1024px) {
+  .lamonto-gallery { columns: 3; column-gap: 20px; }
+  .gallery-item { margin-bottom: 22px; }
+}

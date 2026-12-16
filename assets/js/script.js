@@ -234,19 +234,22 @@ const PROJECTS = {
   'vm-brand': {
     kicker: '2020 — · Brand Identity',
     title: 'La Monto 브랜드 아이덴티티 시스템',
-    desc: '개인 브랜드 라몬토의 로고와 표기 규칙, 컬러·패턴, 인쇄물과 사인까지 한 벌로 정리한 아이덴티티입니다. 닙과 잉크의 흐름을 동그라미 안에 담은 심볼과 세로로 쌓은 워드마크를 기본형으로 두고, 조합형·모노타입·반전형을 용도에 따라 나눠 씁니다. 로고를 일정한 간격으로 반복 배치한 워터마크 패턴은 패키지와 봉투, 배경에 같은 밀도로 깔리도록 간격과 여백을 맞췄습니다.',
-    outcomes: ['심볼 · 워드마크 · 조합형 로고 세트', '컬러 · 패턴 · 서체 규칙을 담은 가이드 시트', '간판 · 패키지 목업까지 적용 확인'],
+    desc: '개인 브랜드 라몬토의 로고와 표기 규칙, 컬러·패턴, 인쇄물과 사인까지 한 벌로 정리한 아이덴티티입니다. 닙과 잉크의 흐름을 동그라미 안에 담은 심볼과 세로로 쌓은 워드마크를 기본형으로 두고, 조합형·모노타입·반전형을 용도에 따라 나눠 씁니다. 로고를 일정한 간격으로 반복 배치한 워터마크 패턴은 패키지와 봉투, 배경에 같은 밀도로 깔리도록 간격과 여백을 맞췄습니다. 같은 규칙을 명함과 사원증, 레터헤드·봉투로 이어지는 문구 세트에 그대로 적용해 한 벌의 인쇄물로 마감했습니다.',
+    outcomes: ['심볼 · 워드마크 · 조합형 로고 세트', '컬러 · 패턴 · 서체 규칙을 담은 가이드 시트', '명함 · 배지 · 문구 세트까지 적용', '간판 · 패키지 목업까지 적용 확인'],
     meta: [
       ['역할', '브랜드 아이덴티티 · 로고 · 인쇄물'],
       ['도구', 'Illustrator · InDesign'],
       ['기간', '2020 —'],
-      ['결과물', '로고 세트, 브랜드 가이드, 워터마크 패턴, 사인 목업']
+      ['결과물', '로고 세트, 브랜드 가이드, 명함 · 사원증, 문구 세트, 워터마크 패턴, 사인 목업']
     ],
     images: [
+      ['vm-brandguide.jpg', '로고 조합과 컬러 · 패턴 규칙을 정리한 브랜드 가이드 시트'],
       ['vm-logo-mark.jpg', '라몬토 심볼 — 동그라미 안에 담은 닙과 잉크의 흐름'],
       ['vm-wordmark.jpg', '세로로 쌓은 라몬토 워드마크'],
-      ['vm-brandguide.jpg', '로고 조합과 컬러 · 패턴 규칙을 정리한 브랜드 가이드 시트'],
       ['vm-pattern.jpg', '로고를 반복 배치한 워터마크 패턴'],
+      ['vm-card.jpg', '오렌지 배경 위에 흩어 놓은 라몬토 명함 앞 · 뒷면 목업'],
+      ['vm-badge.jpg', '목걸이 줄에 건 라몬토 배지와 사원증 목업'],
+      ['vm-stationery.jpg', '레터헤드 · 봉투 · 엽서 · 머그로 구성한 라몬토 문구 세트'],
       ['vm-signage.jpg', '건물 외벽에 로고를 적용한 사인 목업']
     ],
     links: [
@@ -435,7 +438,7 @@ const closeModal = function () {
   document.body.style.overflow = '';
 };
 
-const openProject = function (key) {
+const openProject = function (key, focusImage) {
 
   const project = PROJECTS[key];
   if (!project || !modalContainer) return;
@@ -470,10 +473,23 @@ const openProject = function (key) {
   document.body.style.overflow = 'hidden';
   modalContainer.scrollTop = 0;
 
+  /* 갤러리 썸네일에서 열었으면 그 이미지 위치로 바로 이동 */
+  if (focusImage) {
+    const figures = modalMedia.querySelectorAll('figure');
+    let target = null;
+
+    figures.forEach(function (figure) {
+      const img = figure.querySelector('img');
+      if (!target && img && (img.getAttribute('src') || '').endsWith(focusImage)) target = figure;
+    });
+
+    if (target) modalContainer.scrollTop = Math.max(target.offsetTop - 12, 0);
+  }
+
 };
 
 document.querySelectorAll('[data-project]').forEach((btn) => {
-  btn.addEventListener('click', function () { openProject(this.dataset.project); });
+  btn.addEventListener('click', function () { openProject(this.dataset.project, this.dataset.image); });
 });
 
 if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeModal);
