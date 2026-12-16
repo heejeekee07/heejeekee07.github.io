@@ -131,7 +131,7 @@ const PROJECTS = {
   expo: {
     kicker: 'International Trade Show · Booth Design',
     title: 'Expo & Exhibition — International Trade Show',
-    desc: '해외 놀이기구 전시회에 참가해 부스 제품을 설계·제작·설치했습니다. 공룡 테마 클라이밍 구조물과 파도형 클라이머, 두개골 조형물을 부스 동선에 맞춰 배치하고, 현수막 사인과 안내 패널까지 같은 그래픽 규칙으로 마감했습니다. 전시 후에는 현장 설치까지 이어서 확인했습니다.',
+    desc: '해외 놀이기구 전시회에 참가해 부스 제품을 설계·제작·설치했습니다. 공룡 테마 클라이밍 구조물과 파도형 클라이머, 두개골 조형물을 부스 동선에 맞춰 배치하고, 현수막 사인과 안내 패널까지 같은 그래픽 규칙으로 마감했습니다. 전시 후에는 현장 설치까지 이어서 확인했습니다. 부스에서 선보인 제품이 해외 바이어 제안으로 이어져 제품 수주와 매출로 연결됐습니다.',
     outcomes: ['부스 제품 설계 · 제작 · 설치', 'Booth Design 3컷', 'On-site Installation 1컷', '현수막 사인 · 안내 패널 그래픽'],
     meta: [
       ['역할', '부스 제품 설계 · 3D 모델링 · 그래픽 · 설치'],
@@ -203,8 +203,8 @@ const PROJECTS = {
   playground: {
     kicker: '2024 — 2026 · Playground · Structure Design',
     title: '놀이시설 신규 구조물 설계',
-    desc: '놀이시설·조경 구조물을 설계·제조하는 회사에서 미국 바이어 7개사(GameTime · Playcraft Systems · Play & Park · Superior, Aneby, CREO, Design Park)와 신규 구조물 20건을 설계했습니다. Rhino로 구조를 모델링하고 GstarCAD로 도면 60+, 설치 매뉴얼 80+, 렌더링 70+를 제작해 파트리스트·체크리스트와 함께 표준화했습니다. AS/NZS · EN · ASTM 안전규정에 맞춰 이격과 부품 구성을 조정했고, 수족관 실내·해변·공원처럼 설치 환경이 달라도 같은 파츠로 대응하도록 기준을 맞췄습니다.',
-    outcomes: ['미국 바이어 7개사 협업', '신규 구조물 20건', '도면 60+ · 매뉴얼 80+ · 렌더링 70+', 'AS/NZS · EN · ASTM 규정 대응'],
+    desc: '놀이시설·조경 구조물을 설계·제조하는 회사에서 미국 바이어 7개사(GameTime · Playcraft Systems · Play & Park · Superior, Aneby, CREO, Design Park)와 신규 구조물 20건을 설계했습니다. 미국 파트너에 제안서를 올려 제품 수주를 성사시켰고, 그 수주가 매출로 이어졌습니다(제안 → 수주 → 매출). Unit Net Series는 시리즈 전체의 3D 모델링과 렌더링을 한 세트로 완수했습니다.  Rhino로 구조를 모델링하고 GstarCAD로 도면 60+, 설치 매뉴얼 80+, 렌더링 70+를 제작해 파트리스트·체크리스트와 함께 표준화했습니다. AS/NZS · EN · ASTM 안전규정에 맞춰 이격과 부품 구성을 조정했고, 수족관 실내·해변·공원처럼 설치 환경이 달라도 같은 파츠로 대응하도록 기준을 맞췄습니다.',
+    outcomes: ['US proposal → product order secured → revenue impact', 'Unit Net Series — full-set 3D modeling & rendering', '미국 바이어 7개사 협업', '신규 구조물 20건', '도면 60+ · 매뉴얼 80+ · 렌더링 70+', 'AS/NZS · EN · ASTM 규정 대응'],
     meta: [
       ['역할', '신규 구조물 설계 · 3D 모델링 · 도면 · 매뉴얼 · 체크리스트'],
       ['도구', 'Rhino 3D · GstarCAD · KeyShot'],

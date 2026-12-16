@@ -2947,3 +2947,12 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
   font-style: italic;
   line-height: 1.6;
 }
+
+.fab-note {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.fab-note strong { color: var(--white-2); font-weight: var(--fw-500); }
