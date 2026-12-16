@@ -115,7 +115,9 @@ const PROJECTS = {
     ],
     images: [
       ['lamonto-brand.jpg', 'La Monto 명함, 배지, 리플릿, 사인 이미지'],
-      ['vm-card.jpg', '오렌지 배경 위에 흩어 놓은 라몬토 명함 앞 · 뒷면 목업'],
+      ['vm-card-mockup.jpg', '오렌지 배경 위에 흩어 놓은 라몬토 명함 목업', '1600 / 1140'],
+      ['vm-card-mark.jpg', '라몬토 명함 워드마크 면', '1040 / 638'],
+      ['vm-card-info.jpg', '라몬토 명함 이름 · 연락처 면', '1040 / 639'],
       ['vm-badge.jpg', '목걸이 줄에 건 라몬토 배지와 사원증 목업'],
       ['vm-stationery.jpg', '레터헤드 · 봉투 · 엽서 · 머그로 구성한 라몬토 문구 세트'],
       ['lamonto-cover.jpg', 'La Monto 딥펜 패키지']
@@ -255,11 +257,15 @@ const PROJECTS = {
       ['결과물', '로고 세트, 브랜드 가이드, 명함 · 사원증, 문구 세트, 워터마크 패턴, 사인 목업']
     ],
     images: [
+      ['vm-brand-mockup.jpg', '레터헤드 · 명함 · 봉투 · 머그 · 연필을 함께 놓은 라몬토 브랜드 목업', '4 / 3'],
+      ['vm-brand-cover.jpg', '세로로 쪼갠 La monto 워드마크와 큰 원형 로고를 넣은 브랜드 커버', '1400 / 1980'],
       ['vm-brandguide.jpg', '로고 조합과 컬러 · 패턴 규칙을 정리한 브랜드 가이드 시트'],
       ['vm-logo-mark.jpg', '라몬토 심볼 — 동그라미 안에 담은 닙과 잉크의 흐름'],
       ['vm-wordmark.jpg', '세로로 쌓은 라몬토 워드마크'],
       ['vm-pattern.jpg', '로고를 반복 배치한 워터마크 패턴'],
-      ['vm-card.jpg', '오렌지 배경 위에 흩어 놓은 라몬토 명함 앞 · 뒷면 목업'],
+      ['vm-card-mockup.jpg', '오렌지 배경 위에 흩어 놓은 라몬토 명함 목업', '1600 / 1140'],
+      ['vm-card-mark.jpg', '라몬토 명함 워드마크 면', '1040 / 638'],
+      ['vm-card-info.jpg', '라몬토 명함 이름 · 연락처 면', '1040 / 639'],
       ['vm-badge.jpg', '목걸이 줄에 건 라몬토 배지와 사원증 목업'],
       ['vm-stationery.jpg', '레터헤드 · 봉투 · 엽서 · 머그로 구성한 라몬토 문구 세트'],
       ['vm-signage.jpg', '건물 외벽에 로고를 적용한 사인 목업']
@@ -282,11 +288,12 @@ const PROJECTS = {
       ['결과물', '아이디어 노트, 만다라트, 투데이 플래너, 플레이 캘린더, 연력 포스터']
     ],
     images: [
-      ['vm-ideanote.jpg', '주제 · 기록 · 다음 행동으로 나눈 아이디어 노트 템플릿'],
-      ['vm-mandalart.jpg', '연간 목표를 한 장에 펼친 라몬토 만다라트'],
-      ['vm-todayplanner.jpg', '시간표 · 할 일 · 집중도 · 에너지를 담은 투데이 플래너'],
-      ['vm-calendar2026.jpg', '매달 다른 오브제 일러스트로 구성한 2026 플레이 캘린더'],
-      ['vm-yearplanner.jpg', '12개월 흐름을 색으로 구분한 2026 연력 포스터']
+      ['vm-planner2026-blue.jpg', '2026 연간 플래너 — Blue', '700 / 1575'],
+      ['vm-planner2026-pink.jpg', '2026 연간 플래너 — Pink', '700 / 1574'],
+      ['vm-yearplanner.jpg', '12개월 흐름을 색으로 구분한 2026 연력 포스터'],
+      ['vm-mandal2026.jpg', '2026 Mandal-Art 만다라트 목표 템플릿', '1400 / 1980'],
+      ['vm-note-grid.jpg', '주황 그리드 노트 시트 — Topic · Date · Next action', '1400 / 1980'],
+      ['vm-todayplanner-v1.jpg', '오늘 하루 계획표 — 시간표 · 물 · 집중 · 투두 · 수면 · 기분', '1400 / 1986']
     ],
     links: [
       { label: 'Pinterest — 라몬토 보드', href: 'https://kr.pinterest.com/heejeekee07/라몬토-lamonto/' }
@@ -294,8 +301,8 @@ const PROJECTS = {
   },
 
   'vm-goods': {
-    kicker: 'Goods · Character Graphic',
-    title: '라몬토 캐릭터 · 굿즈 그래픽',
+    kicker: 'Illustration & Goods',
+    title: '라몬토 일러스트 · 굿즈 그래픽',
     desc: '라몬토의 말 캐릭터를 안경닦이와 클리닝 클로스, 티셔츠에 옮긴 그래픽 작업입니다. 별을 든 말을 한 획으로 이어 그려 붉은색 한 색으로 눌러 담고, 원단 위에서 형태가 흐트러지지 않도록 선 굵기와 여백을 다시 잡았습니다. 파란 원단에서는 붉은 말과 노란 별로, 검은 티셔츠에서는 주황으로 색을 바꿔 같은 원화가 다른 물건으로 보이게 했습니다.',
     outcomes: ['말 캐릭터 원화 1점 → 굿즈 3종', '원단 · 의류에 맞춘 색 변주', '안경닦이 · 클리닝 클로스 · 그래픽 티셔츠'],
     meta: [
@@ -304,12 +311,48 @@ const PROJECTS = {
       ['결과물', '안경닦이, 클리닝 클로스, 그래픽 티셔츠']
     ],
     images: [
+      ['vm-griptok-house.jpg', '집 그립톡 도안 — 빨간 지붕과 얼굴, 파란 굴뚝 연기', '709 / 827'],
+      ['vm-acryltok-bear.jpg', '곰 아크릴톡 도안 — 아기 곰을 안고 있는 큰 곰', '694 / 700'],
+      ['vm-lenscloth-knit.jpg', '니트 안경닦이 실물 목업 — 파란 천에 빨간 말과 Lamonto 자수', '1000 / 1500'],
       ['vm-goods-cloth.jpg', '파란 원단에 붉은 말과 노란 별을 인쇄한 클리닝 클로스'],
-      ['vm-goods-lenscloth.jpg', '안경과 함께 놓은 말 그래픽 안경닦이'],
-      ['vm-goods-tshirt.jpg', '검은 티셔츠에 주황 말 그래픽을 넣은 제품 사진']
+      ['vm-goods-tshirt.jpg', '검은 티셔츠에 주황 말 그래픽을 넣은 제품 사진'],
+      ['vm-badge.jpg', '목걸이 줄에 건 라몬토 배지와 사원증 목업']
     ],
     links: [
       { label: 'Pinterest — 라몬토 보드', href: 'https://kr.pinterest.com/heejeekee07/라몬토-lamonto/' }
+    ]
+  },
+
+  'vm-paper': {
+    kicker: '2026 · Stationery & Paper',
+    title: 'La monto — 2026 종이 문구 라인',
+    desc: '개인 브랜드 라몬토로 기획하고 인쇄까지 마친 2026 종이 문구 라인입니다. 사진 위에 그림과 손글씨를 얹은 엽서 앞 · 뒷면, 양초가 격자로 반복되는 메모지와 접시 세트, 나무 그림 편지지, 오브제 일러스트로 채운 Play: 2026 Edition 연간 캘린더, 12개월을 색으로 구분한 연간 플래너까지 같은 여백과 색 규칙으로 묶었습니다. 종이와 인쇄 사양을 직접 정하고 인쇄소와 조율해 마감했습니다.',
+    outcomes: ['엽서 · 메모지 · 편지지 · 접시 세트', 'Play: 2026 Edition 연간 캘린더', '2026 연간 플래너 블루 · 핑크', '2026 인쇄 완료'],
+    meta: [
+      ['역할', '개인 브랜드 기획 · 그래픽 · 인쇄'],
+      ['도구', 'Illustrator · InDesign'],
+      ['기간', '2026'],
+      ['결과물', '엽서 3종, 메모지, 편지지 세트, 접시 세트, 연간 캘린더, 연간 플래너 2색']
+    ],
+    images: [
+      ['vm-paper-mockup.jpg', '어두운 탁자 위에 놓인 라몬토 엽서 · 메모지 · 접시 실물 사진', '1365 / 2048'],
+      ['vm-calendar-frame.jpg', '액자 목업 — 햇살이 드는 실내에 건 Play: 2026 Edition 연간 캘린더', '1600 / 1200'],
+      ['vm-calendar-flat.jpg', 'Play: 2026 Edition 연간 캘린더 도안 전체', '1600 / 1996'],
+      ['vm-paper-cow-front.jpg', '스위스 목초지 사진 위에 소 그림과 SMALL JOY, BIG MOMENTUM 문구를 얹은 엽서 앞면', '595 / 886'],
+      ['vm-paper-cow-back.jpg', '노란 바탕에 소 그림과 손글씨 선을 그린 엽서 뒷면', '593 / 886'],
+      ['vm-paper-candle-note.jpg', '파란 양초가 격자로 반복되는 메모지 — Make your days Small Festivals', '599 / 886'],
+      ['vm-paper-candle-set.jpg', '양초 패턴 메모지와 별이 흩어진 접시 두 장', '1323 / 886'],
+      ['vm-paper-picnic-card.jpg', '초원 사진 위에 One Life, let’s live like a picnic 손글씨를 얹은 엽서', '1194 / 1772'],
+      ['vm-paper-letter-set.jpg', '사진 편지지와 나무 그림 편지지로 묶은 편지지 세트', '1400 / 938'],
+      ['vm-postcard-swiss.jpg', '스위스 풍경 사진에 손글씨를 얹은 엽서', '564 / 837'],
+      ['vm-stationery.jpg', '레터헤드 · 봉투 · 엽서 · 머그로 구성한 라몬토 문구 세트', '908 / 917'],
+      ['vm-mandal2026.jpg', '2026 Mandal-Art 만다라트 목표 템플릿', '1400 / 1980'],
+      ['vm-note-grid.jpg', '주황 그리드 노트 시트 — Topic · Date · Next action', '1400 / 1980'],
+      ['vm-todayplanner-v1.jpg', '오늘 하루 계획표 — 시간표 · 물 · 집중 · 투두 · 수면 · 기분', '1400 / 1986'],
+      ['vm-todayplanner-v2.jpg', '오늘 하루 계획표 두 번째 버전', '1400 / 1980']
+    ],
+    links: [
+      { label: 'Instagram @la_monto_studio', href: 'https://www.instagram.com/la_monto_studio/' }
     ]
   },
 

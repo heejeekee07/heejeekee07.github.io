@@ -2888,3 +2888,62 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 @media (min-width: 640px) {
   .editorial-list { grid-template-columns: 1fr 1fr; gap: 18px; }
 }
+
+/* ---------- Visual & Graphic Design (역량 목록) ---------- */
+
+.capability {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--jet);
+}
+
+.capability-lead {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.capability-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 30px;
+  border-top: 1px solid hsla(0, 0%, 22%, 0.65);
+}
+
+.capability-item {
+  display: grid;
+  grid-template-columns: minmax(0, 104px) minmax(0, 1fr);
+  gap: 4px 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid hsla(0, 0%, 22%, 0.65);
+}
+
+.capability-name {
+  color: var(--white-2);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-500);
+  line-height: 1.5;
+  word-break: keep-all;
+}
+
+.capability-text {
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+@media (min-width: 768px) {
+  .capability-list { grid-template-columns: 1fr 1fr; }
+  .capability-item { grid-template-columns: 132px minmax(0, 1fr); gap: 4px 16px; }
+}
+
+.about-tagline {
+  display: block;
+  margin-top: 10px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  font-style: italic;
+  line-height: 1.6;
+}
