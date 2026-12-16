@@ -2135,11 +2135,11 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 .project-modal-media figure {
   position: relative;
   background: var(--onyx);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--ar, 4 / 3);
   overflow: hidden;
 }
 
-.project-modal-media figure:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+.project-modal-media figure:first-child { grid-column: 1 / -1; aspect-ratio: var(--ar, 16 / 9); }
 
 .project-modal-media img { width: 100%; height: 100%; object-fit: contain; }
 
@@ -2607,4 +2607,284 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 
 @media (min-width: 640px) {
   .fabrication-list { grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 22px; }
+}
+
+/* ---------- Prototyping & Fabrication (사진 + 장비 칩) ---------- */
+
+.fabrication-lead {
+  color: var(--light-gray);
+  font-size: var(--fs-6);
+  line-height: 1.8;
+  margin: 12px 0 16px;
+}
+
+.fab-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.fab-chips li {
+  border: 1px solid var(--jet);
+  background: hsla(0, 0%, 100%, 0.03);
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  letter-spacing: 0.02em;
+  padding: 5px 11px;
+  border-radius: 20px;
+}
+
+.fab-gallery { display: grid; gap: 16px; }
+
+.fab-thumb {
+  margin-bottom: 8px;
+  border-radius: 12px;
+  border: 1px solid var(--jet);
+  background: var(--onyx);
+}
+
+.fab-caption {
+  display: block;
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  line-height: 1.4;
+}
+
+@media (min-width: 640px) {
+  .fab-gallery { grid-template-columns: 1fr 1fr; gap: 20px; }
+}
+
+/* ---------- Awards & Exhibitions ---------- */
+
+.awards {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--jet);
+}
+
+.award-table { border-top: 1px solid hsla(0, 0%, 22%, 0.65); }
+
+.award-group {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 4px 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid hsla(0, 0%, 22%, 0.65);
+}
+
+.award-year {
+  color: var(--white-2);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-500);
+  letter-spacing: 0.04em;
+}
+
+.award-items { display: grid; gap: 6px; }
+
+.award-items li {
+  color: var(--light-gray);
+  font-size: var(--fs-7);
+  line-height: 1.55;
+}
+
+@media (min-width: 640px) {
+  .award-group { grid-template-columns: 72px 1fr; gap: 4px 22px; padding: 16px 0; }
+}
+
+/* ---------- 원본 포트폴리오 29쪽 ---------- */
+
+.portfolio-archive {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--jet);
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.page-open { display: block; width: 100%; text-align: left; }
+
+.page-thumb {
+  margin-bottom: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--jet);
+  background: var(--onyx);
+}
+
+.page-cap {
+  display: block;
+  padding-left: 2px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  letter-spacing: 0.08em;
+}
+
+.page-open:hover .page-cap { color: var(--white-2); }
+.page-open:hover .page-thumb img { transform: scale(1.03); }
+
+@media (min-width: 580px) {
+  .page-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+}
+
+@media (min-width: 1024px) {
+  .page-grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+}
+
+/* ---------- 페이지 라이트박스 ---------- */
+
+.page-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 26px 14px 18px;
+  overscroll-behavior: contain;
+}
+
+.page-lightbox.active { display: flex; }
+
+.page-lightbox .overlay {
+  background: hsla(0, 0%, 4%, 0.88);
+}
+
+.page-lightbox.active .overlay {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all;
+}
+
+.page-lightbox-figure {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 1180px;
+}
+
+.page-lightbox-img {
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 96px);
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 1px solid var(--jet);
+  background: var(--onyx);
+}
+
+.page-lightbox-cap {
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  letter-spacing: 0.12em;
+}
+
+.page-lightbox .modal-close-btn {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 3;
+  opacity: 0.9;
+}
+
+.page-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--jet);
+  background: hsla(240, 2%, 12%, 0.82);
+  color: var(--white-2);
+  font-size: 18px;
+}
+
+.page-nav:hover { background: var(--jet); }
+
+.page-nav-prev { left: 12px; }
+.page-nav-next { right: 12px; }
+
+@media (min-width: 768px) {
+  .page-nav-prev { left: 26px; }
+  .page-nav-next { right: 26px; }
+}
+
+/* ---------- 외부 링크 밴드 ---------- */
+
+.site-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px 6px;
+}
+
+.site-links a {
+  color: hsla(0, 0%, 84%, 0.6);
+  font-size: var(--fs-8);
+  letter-spacing: 0.04em;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: var(--transition-1);
+}
+
+.site-links a:hover {
+  color: var(--white-2);
+  border-bottom-color: var(--white-2);
+}
+
+/* ---------- Editorial & Print ---------- */
+
+.editorial {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--jet);
+}
+
+.editorial-list { display: grid; gap: 16px; }
+
+.editorial-item {
+  padding: 16px 18px;
+  border: 1px solid var(--jet);
+  border-radius: 14px;
+  background: var(--bg-gradient-jet);
+}
+
+.editorial-title {
+  color: var(--white-2);
+  font-size: var(--fs-5);
+  font-weight: var(--fw-500);
+  margin-bottom: 6px;
+}
+
+.editorial-text {
+  color: var(--light-gray-70);
+  font-size: var(--fs-7);
+  line-height: 1.7;
+}
+
+.editorial-tools {
+  margin-top: 14px;
+  color: var(--light-gray-70);
+  font-size: var(--fs-8);
+  letter-spacing: 0.06em;
+}
+
+@media (min-width: 640px) {
+  .editorial-list { grid-template-columns: 1fr 1fr; gap: 18px; }
 }

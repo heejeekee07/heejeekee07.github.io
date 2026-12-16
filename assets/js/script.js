@@ -93,7 +93,8 @@ const PROJECTS = {
       ['lamonto-hand.jpg', 'La Monto 딥펜을 손에 쥐고 잉크병 위에서 촬영한 제품 사진'],
       ['lamonto-structure.jpg', '딥펜 단면과 닙 보관 구조 설명 이미지'],
       ['lamonto-scene.jpg', '딥펜과 잉크병을 놓은 스타일링 사진'],
-      ['lamonto-cover.jpg', 'La Monto 딥펜 박스 패키지 사진']
+      ['lamonto-cover.jpg', 'La Monto 딥펜 박스 패키지 사진'],
+      ['lamonto-brand.jpg', '명함 · 배지 · 리플릿 · 사인 목업을 한 장에 모은 라몬토 브랜드 적용 이미지']
     ],
     links: [
       { label: 'YouTube — 디자인코리아 2023 부스 전시', href: 'https://youtu.be/tA0w2bQwp4E' },
@@ -114,6 +115,9 @@ const PROJECTS = {
     ],
     images: [
       ['lamonto-brand.jpg', 'La Monto 명함, 배지, 리플릿, 사인 이미지'],
+      ['vm-card.jpg', '오렌지 배경 위에 흩어 놓은 라몬토 명함 앞 · 뒷면 목업'],
+      ['vm-badge.jpg', '목걸이 줄에 건 라몬토 배지와 사원증 목업'],
+      ['vm-stationery.jpg', '레터헤드 · 봉투 · 엽서 · 머그로 구성한 라몬토 문구 세트'],
       ['lamonto-cover.jpg', 'La Monto 딥펜 패키지']
     ],
     links: [
@@ -179,19 +183,27 @@ const PROJECTS = {
   playground: {
     kicker: '2024 — 2026 · Playground · Structure Design',
     title: '놀이시설 신규 구조물 설계',
-    desc: '놀이시설·조경 구조물을 설계·제조하는 회사에서 GameTime · Playcraft Systems · Play & Park · Superior(미국), Aneby(스웨덴), CREO(네덜란드), Design Park(한국)까지 7개사와 일하며 신규 구조물을 설계했습니다. 바이어 요구와 안전규정에 맞춰 Rhino로 구조를 모델링하고 GstarCAD로 도면을 작성했으며, 부품 구성을 표준화한 파트리스트 시스템을 세워 설계 변경에 빠르게 대응했습니다.',
-    outcomes: ['해외·국내 바이어 7개사 협업', '신규 구조물 20건', '설계 도면 100건', '파트리스트 시스템 구축'],
+    desc: '놀이시설·조경 구조물을 설계·제조하는 회사에서 미국 바이어 7개사(GameTime · Playcraft Systems · Play & Park · Superior, Aneby, CREO, Design Park)와 신규 구조물 20건을 설계했습니다. Rhino로 구조를 모델링하고 GstarCAD로 도면 60+, 설치 매뉴얼 80+, 렌더링 70+를 제작해 파트리스트·체크리스트와 함께 표준화했습니다. AS/NZS · EN · ASTM 안전규정에 맞춰 이격과 부품 구성을 조정했고, 수족관 실내·해변·공원처럼 설치 환경이 달라도 같은 파츠로 대응하도록 기준을 맞췄습니다.',
+    outcomes: ['미국 바이어 7개사 협업', '신규 구조물 20건', '도면 60+ · 매뉴얼 80+ · 렌더링 70+', 'AS/NZS · EN · ASTM 규정 대응'],
     meta: [
-      ['역할', '신규 구조물 설계 · 3D 모델링 · 도면'],
+      ['역할', '신규 구조물 설계 · 3D 모델링 · 도면 · 매뉴얼 · 체크리스트'],
       ['도구', 'Rhino 3D · GstarCAD · KeyShot'],
       ['기간', '2024.01 — 2026.07'],
-      ['기여도', '70% · 바이어 7개사']
+      ['산출물', 'Rhino 모델링, GstarCAD 도면, 파트리스트, 설치 매뉴얼, 체크리스트']
     ],
     images: [
-      ['play-insitu.jpg', '물방울 형태 클라이머가 설치된 놀이터'],
-      ['play-tube.jpg', '튜브 슬라이드가 결합된 놀이 구조물'],
-      ['play-monkey.jpg', '원숭이 캐릭터 클라이머가 설치된 놀이터'],
-      ['play-crab.jpg', '게 형태 클라이머가 설치된 놀이터']
+      ['play-fish-render.jpg', '피시 클라이머 3D 렌더', '1423 / 1105'],
+      ['play-fish-render2.jpg', '그린 크리처 클라이머 렌더', '1492 / 1054'],
+      ['play-fish-install.jpg', '수족관 놀이공간 설치 (미국) — 아이들이 피시 클라이머를 타고 있는 모습', '1173 / 912'],
+      ['play-spider-render.jpg', '스파이더 클라이머 렌더', '1492 / 1054'],
+      ['play-spider-render2.jpg', '스파이더 클라이머 렌더 — 컬러 변주', '1600 / 1130'],
+      ['play-spider-install.jpg', '스파이더 클라이머 설치 — 아이들이 오르내리는 현장', '1224 / 864'],
+      ['play-spider-scene.jpg', '스파이더 클라이머 설치 환경 시뮬레이션', '1448 / 1086'],
+      ['play-egg-render.jpg', '에그 스피너 렌더', '1600 / 1067'],
+      ['play-egg-render2.jpg', '에그 스피너 렌더 — 두 기를 나란히 배치한 안', '1600 / 1067'],
+      ['play-egg-install.jpg', '에그 스피너 2기 — 해변 놀이터 설치', '1264 / 843'],
+      ['play-monkey-scene.jpg', '몬키 클라이머 설치 환경 시뮬레이션', '1440 / 720'],
+      ['play-crab-install.jpg', '클라이머 + 튜브 슬라이드 — 공원 설치', '922 / 1152']
     ],
     links: [
       { label: 'GameTime (USA)', href: 'https://www.gametime.com/' }
@@ -444,7 +456,8 @@ const openProject = function (key, focusImage) {
   if (!project || !modalContainer) return;
 
   modalMedia.innerHTML = project.images.map(function (image) {
-    return `<figure><img src="${IMG}${image[0]}" alt="${image[1]}" loading="lazy"></figure>`;
+    const ratio = image[2] ? ` style="--ar: ${image[2]};"` : '';
+    return `<figure${ratio}><img src="${IMG}${image[0]}" alt="${image[1]}" loading="lazy"></figure>`;
   }).join('');
 
   modalKicker.textContent = project.kicker;
@@ -537,3 +550,58 @@ if (form) {
       + '&body=' + encodeURIComponent(content);
   });
 }
+
+/* ------------------------------------------------------------
+   7. 원본 포트폴리오 페이지 라이트박스
+   ------------------------------------------------------------ */
+
+const pageLightbox = document.querySelector('[data-page-lightbox]');
+const pageImage = document.querySelector('[data-page-image]');
+const pageCaption = document.querySelector('[data-page-caption]');
+const PAGE_TOTAL = document.querySelectorAll('[data-archive]').length;
+let pageIndex = 1;
+
+const openPage = function (page) {
+  if (!pageLightbox || !pageImage) return;
+
+  const total = PAGE_TOTAL || 29;
+  pageIndex = Math.min(Math.max(parseInt(page, 10) || 1, 1), total);
+
+  const file = String(pageIndex).padStart(2, '0');
+  pageImage.src = `./assets/images/pages/page-${file}.jpg`;
+
+  const source = document.querySelector(`[data-archive="${pageIndex}"] img`);
+  pageImage.alt = source ? source.alt : `원본 포트폴리오 ${pageIndex}쪽`;
+
+  if (pageCaption) pageCaption.textContent = `${pageIndex} / ${total}`;
+
+  pageLightbox.classList.add('active');
+  document.body.style.overflow = 'hidden';
+};
+
+const closePage = function () {
+  if (!pageLightbox) return;
+  pageLightbox.classList.remove('active');
+  document.body.style.overflow = '';
+};
+
+document.querySelectorAll('[data-archive]').forEach(function (btn) {
+  btn.addEventListener('click', function () { openPage(this.dataset.archive); });
+});
+
+const pageCloseBtn = document.querySelector('[data-page-close]');
+const pageOverlay = document.querySelector('[data-page-overlay]');
+const pagePrevBtn = document.querySelector('[data-page-prev]');
+const pageNextBtn = document.querySelector('[data-page-next]');
+
+if (pageCloseBtn) pageCloseBtn.addEventListener('click', closePage);
+if (pageOverlay) pageOverlay.addEventListener('click', closePage);
+if (pagePrevBtn) pagePrevBtn.addEventListener('click', function () { openPage(pageIndex - 1); });
+if (pageNextBtn) pageNextBtn.addEventListener('click', function () { openPage(pageIndex + 1); });
+
+document.addEventListener('keydown', function (event) {
+  if (!pageLightbox || !pageLightbox.classList.contains('active')) return;
+  if (event.key === 'Escape') closePage();
+  if (event.key === 'ArrowLeft') openPage(pageIndex - 1);
+  if (event.key === 'ArrowRight') openPage(pageIndex + 1);
+});
