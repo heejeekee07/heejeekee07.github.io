@@ -2064,7 +2064,7 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 /* ---------- portfolio cards ---------- */
 
 .project-img {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: var(--ar, 4 / 3);
     height: auto;
     background: var(--onyx);
 }
@@ -2141,7 +2141,7 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 
 .project-modal-media figure:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
 
-.project-modal-media img { width: 100%; height: 100%; object-fit: cover; }
+.project-modal-media img { width: 100%; height: 100%; object-fit: contain; }
 
 .project-modal-body { padding: 20px; }
 
@@ -2423,9 +2423,13 @@ h1, h2, h3, h4, h5 { letter-spacing: -0.02em; }
 .visual-list { grid-template-columns: repeat(2, 1fr); gap: 22px 16px; }
 
 .visual-list .project-img {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: var(--ar, 4 / 5);
   background: var(--onyx);
 }
+
+/* 썸네일이 서로 다른 비율이어도 위쪽을 맞춰 정렬 */
+.project-list,
+.visual-list { align-items: start; }
 
 .visual-list .project-year { letter-spacing: 0.14em; }
 
