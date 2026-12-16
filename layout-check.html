@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title>layout check</title>
+<style>body{margin:0;background:#111;color:#ddd;font:12px/1.4 monospace}iframe{border:1px solid #444;display:block}#out{padding:8px;white-space:pre-wrap}</style></head>
+<body><pre id="out">measuring…</pre><div id="frames"></div>
+<script>
+const widths=[390,900,1440], pages=['#portfolio','#resume','#about'], res={};
+let pending=widths.length*pages.length;
+widths.forEach(w=>pages.forEach(pg=>{
+  const f=document.createElement('iframe'); f.width=w; f.height=1000; f.src='./'+pg;
+  f.onload=()=>setTimeout(()=>{
+    try{
+      const d=f.contentDocument, de=d.documentElement, vw=f.contentWindow.innerWidth;
+      const bad=[];
+      d.querySelectorAll('body *').forEach(el=>{
+        const r=el.getBoundingClientRect();
+        if(!r.width&&!r.height) return;
+        if(r.right>vw+1||r.left<-1) bad.push(el.tagName.toLowerCase()+'.'+String(el.className||'').trim().split(/\s+/).join('.')+' '+Math.round(r.left)+'~'+Math.round(r.right));
+      });
+      res[w+pg]={scroll:de.scrollWidth, client:de.clientWidth, overflow:de.scrollWidth-de.clientWidth, bad:bad.slice(0,8), n:bad.length};
+    }catch(e){res[w+pg]={err:String(e)};}
+    if(--pending===0){document.getElementById('out').textContent=JSON.stringify(res,null,1);window.__done=res;}
+  },900);
+  document.getElementById('frames').appendChild(f);
+}));
+</script></body></html>
