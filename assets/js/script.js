@@ -128,6 +128,24 @@ const PROJECTS = {
     ]
   },
 
+  expo: {
+    kicker: 'International Trade Show · Booth Design',
+    title: 'Expo & Exhibition — International Trade Show',
+    desc: '해외 놀이기구 전시회에 참가해 부스 제품을 설계·제작·설치했습니다. 공룡 테마 클라이밍 구조물과 파도형 클라이머, 두개골 조형물을 부스 동선에 맞춰 배치하고, 현수막 사인과 안내 패널까지 같은 그래픽 규칙으로 마감했습니다. 전시 후에는 현장 설치까지 이어서 확인했습니다.',
+    outcomes: ['부스 제품 설계 · 제작 · 설치', 'Booth Design 3컷', 'On-site Installation 1컷', '현수막 사인 · 안내 패널 그래픽'],
+    meta: [
+      ['역할', '부스 제품 설계 · 3D 모델링 · 그래픽 · 설치'],
+      ['도구', 'Rhino 3D · KeyShot · Illustrator'],
+      ['구분', 'Booth Design 3컷 · On-site Installation 1컷']
+    ],
+    images: [
+      ['expo-booth-wide.jpg', '국제 놀이기구 전시회 부스 — 파도형 클라이머와 공룡 테마 구조물', '1056 / 563'],
+      ['expo-dino-structure.jpg', '공룡 테마 플레이 구조물 — 클라이밍 패널과 안내 패널', '1044 / 700'],
+      ['expo-dino-skull.jpg', '공룡 두개골 조형물과 볼 클라이밍 구조물', '601 / 677'],
+      ['expo-install-drone.jpg', '현장 설치(항공 촬영) — 파란 클라이밍 타워와 나선 슬라이드', '1007 / 763']
+    ]
+  },
+
   rocket: {
     kicker: '2022 · Product · 3D Modeling',
     title: 'Launch Light — 로켓 테이블 스탠드',
