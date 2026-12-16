@@ -471,7 +471,10 @@ const openProject = function (key, focusImage) {
   modalContainer.classList.add('active');
   if (overlay) overlay.classList.add('active');
   document.body.style.overflow = 'hidden';
-  modalContainer.scrollTop = 0;
+
+  /* 실제 스크롤은 .project-modal 안에서 일어난다 */
+  const modalScroller = modalContainer.querySelector('.project-modal') || modalContainer;
+  modalScroller.scrollTop = 0;
 
   /* 갤러리 썸네일에서 열었으면 그 이미지 위치로 바로 이동 */
   if (focusImage) {
@@ -483,7 +486,7 @@ const openProject = function (key, focusImage) {
       if (!target && img && (img.getAttribute('src') || '').endsWith(focusImage)) target = figure;
     });
 
-    if (target) modalContainer.scrollTop = Math.max(target.offsetTop - 12, 0);
+    if (target) modalScroller.scrollTop = Math.max(target.offsetTop - 12, 0);
   }
 
 };
